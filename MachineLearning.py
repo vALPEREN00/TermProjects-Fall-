@@ -1,8 +1,7 @@
 """
-                 Makine Öğrenmesi Dersi: Negatif Olmayan Matris(NMF) Ayrıştırması
+                 Machine Learning Project: Non-negative matrix(NMF) decomposition
 
-AD/Soyad: Alperen Ünaldı
-Numara: 221201015 
+Alperen Ünaldı
 """
 
 import numpy as np
